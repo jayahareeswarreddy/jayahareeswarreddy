@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://jayahareeswarreddy.github.io/"><img src="https://img.shields.io/badge/▶_PRESS_START-Portfolio-22c55e?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/jayahareeswarreddy/"><img src="https://img.shields.io/badge/CO--OP-LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:jayahareeswar2004@gmail.com"><img src="https://img.shields.io/badge/SEND_PARTY_INVITE-Email-ef4444?style=for-the-badge" alt="Email"></a>
+  <a href="https://jayahareeswarreddy.github.io/"><img src="https://img.shields.io/badge/▶_PORTFOLIO-22c55e?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/jayahareeswarreddy/"><img src="https://img.shields.io/badge/LINKEDIN-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:jayahareeswar2004@gmail.com"><img src="https://img.shields.io/badge/EMAIL-ef4444?style=for-the-badge" alt="Email"></a>
 </p>
 
 ```text
