@@ -1,21 +1,28 @@
-# Jaya Hareeswar Reddy Gudisa
+<h1 align="center">🎮 PLAYER 1: Jaya Hareeswar Reddy Gudisa</h1>
 
-**Software Engineering | AI Infrastructure | LLM Applications**
+<p align="center">
+  <b>Class:</b> Software Engineer &nbsp;·&nbsp; <b>Guild:</b> AI Infrastructure &amp; LLM Applications
+</p>
 
-I build backend services and AI applications with Python, FastAPI, retrieval systems, and data pipelines. I’m interested in reliable LLM workflows and the infrastructure that supports them.
+<p align="center">
+  <a href="https://jayahareeswarreddy.github.io/"><img src="https://img.shields.io/badge/▶_PRESS_START-Portfolio-22c55e?style=for-the-badge" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/jayahareeswarreddy/"><img src="https://img.shields.io/badge/CO--OP-LinkedIn-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:jayahareeswar2004@gmail.com"><img src="https://img.shields.io/badge/SEND_PARTY_INVITE-Email-ef4444?style=for-the-badge" alt="Email"></a>
+</p>
 
-- Portfolio: [jayahareeswarreddy.github.io](https://jayahareeswarreddy.github.io/)
-- LinkedIn: [linkedin.com/in/jayahareeswarreddy](https://www.linkedin.com/in/jayahareeswarreddy/)
-- Email: [jayahareeswar2004@gmail.com](mailto:jayahareeswar2004@gmail.com)
+```text
+> Player 1 has joined the game.
+> Main quest: build backend services and AI apps that hold up in production.
+> Current obsession: reliable LLM workflows and the infrastructure under them.
+```
 
-## Selected projects
+## 🎒 Inventory
 
-- [NL2SQL](https://github.com/jayahareeswarreddy/nl2sql) — fine-tuned Qwen2.5-Coder-1.5B with 4-bit QLoRA for natural-language-to-SQL on a single free GPU; improved execution accuracy from 66.7% to 71.5% on a held-out test set. [live demo](https://huggingface.co/spaces/JayaHareeswarReddy/nl2sql) · [model](https://huggingface.co/JayaHareeswarReddy/nl2sql-qlora).
-- [Repo Explainer Agent](https://github.com/jayahareeswarreddy/repo-explainer-agent) — a tool-calling agent that answers questions about any public GitHub repo with file:line citations; [live demo](https://repo-explainer-agent.onrender.com/).
-- [ChangeStream](https://github.com/jayahareeswarreddy/ChangeStream) — local-first PostgreSQL change-data-capture with Debezium and Kafka; a Python consumer projects row changes into a read model with at-least-once, replay-safe delivery and a dead-letter queue.
-- [RAG Eval](https://github.com/jayahareeswarreddy/rag-eval) — benchmarked 27 retrieval configurations over 875 Python standard-library modules; [live demo](https://rag-eval-7psf.onrender.com).
-- [FutureTrackAI](https://github.com/jayahareeswarreddy/FutureTrack-AI) — career recommendations across 24 paths, with FastAPI, schema-validated LLM output, and deterministic fallbacks; [live demo](https://jayahareeswarreddy.github.io/FutureTrack-AI/).
+```text
+[ Weapons ]  Python · FastAPI · TypeScript · React
+[ Magic   ]  LLM apps · Agents / tool-calling · RAG · Vector DBs · Fine-tuning (QLoRA/PEFT)
+[ Armor   ]  Docker · Kubernetes
+[ Mounts  ]  Kafka · CDC · Airflow DAGs
+```
 
-## Technologies
-
-Python · FastAPI · LLM applications · Fine-tuning (QLoRA/PEFT) · Agents / tool-calling · RAG · Vector databases · Kafka · CDC · Airflow DAGs · Docker · Kubernetes · React · TypeScript
+<p align="center"><i>Thanks for visiting. Save point reached. 💾</i></p>
