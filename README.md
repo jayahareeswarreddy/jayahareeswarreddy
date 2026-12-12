@@ -1,7 +1,7 @@
 <h1 align="center">🎮 PLAYER 1: Jaya Hareeswar Reddy Gudisa</h1>
 
 <p align="center">
-  <b>Class:</b> Software Engineer &nbsp;·&nbsp; <b>Guild:</b> AI Infrastructure &amp; LLM Applications
+  <b>Class:</b> Software Engineer &nbsp;·&nbsp; <b>Guild:</b> Applied AI &amp; Machine Learning &nbsp;·&nbsp; <b>Base:</b> Python Backend
 </p>
 
 <p align="center">
@@ -12,32 +12,39 @@
 
 ```text
 > Player 1 has joined the game.
-> Main quest: build backend services and AI apps that hold up in production.
-> Current obsession: reliable LLM workflows and the infrastructure under them.
+> Main quest: Python backends, RAG pipelines and AI agent workflows that hold up in production.
+> Current obsession: measuring LLM systems: retrieval quality, token cost and latency.
 ```
 
 ## 🎒 Inventory
 
 **⚔️ Weapons**<br>
 <img src="https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/SQL-475569?style=for-the-badge" alt="SQL">
 <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
-<img src="https://img.shields.io/badge/TypeScript-3178c6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/React-20232a?style=for-the-badge&logo=react&logoColor=white" alt="React">
+<img src="https://img.shields.io/badge/PyTorch-ee4c2c?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
 
 **✨ Magic**<br>
-<img src="https://img.shields.io/badge/LLM_Apps-7c3aed?style=for-the-badge" alt="LLM Apps">
-<img src="https://img.shields.io/badge/Agents-7c3aed?style=for-the-badge" alt="Agents">
+<img src="https://img.shields.io/badge/LLMs-7c3aed?style=for-the-badge" alt="LLMs">
 <img src="https://img.shields.io/badge/RAG-7c3aed?style=for-the-badge" alt="RAG">
-<img src="https://img.shields.io/badge/Vector_DBs-7c3aed?style=for-the-badge" alt="Vector DBs">
+<img src="https://img.shields.io/badge/AI_Agents-7c3aed?style=for-the-badge" alt="AI Agents">
+<img src="https://img.shields.io/badge/Function_Calling-7c3aed?style=for-the-badge" alt="Function Calling">
 <img src="https://img.shields.io/badge/QLoRA_%26_PEFT-ff9d00?style=for-the-badge&logo=huggingface&logoColor=white" alt="QLoRA &amp; PEFT">
+<img src="https://img.shields.io/badge/Hugging_Face-ff9d00?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face">
+
+**🔍 Scouting**<br>
+<img src="https://img.shields.io/badge/Vector_Search-0f766e?style=for-the-badge" alt="Vector Search">
+<img src="https://img.shields.io/badge/BM25-0f766e?style=for-the-badge" alt="BM25">
+<img src="https://img.shields.io/badge/Hybrid_Search-0f766e?style=for-the-badge" alt="Hybrid Search">
 
 **🛡️ Armor**<br>
 <img src="https://img.shields.io/badge/Docker-2496ed?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/Kubernetes-326ce5?style=for-the-badge&logo=kubernetes&logoColor=white" alt="Kubernetes">
+<img src="https://img.shields.io/badge/GitHub_Actions-2088ff?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
 
 **🐎 Mounts**<br>
+<img src="https://img.shields.io/badge/PostgreSQL-4169e1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
 <img src="https://img.shields.io/badge/Kafka-231f20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka">
+<img src="https://img.shields.io/badge/Debezium-475569?style=for-the-badge" alt="Debezium">
 <img src="https://img.shields.io/badge/CDC-475569?style=for-the-badge" alt="CDC">
-<img src="https://img.shields.io/badge/Airflow-017cee?style=for-the-badge&logo=apacheairflow&logoColor=white" alt="Airflow">
 
 <p align="center"><i>Thanks for visiting. Save point reached. 💾</i></p>
