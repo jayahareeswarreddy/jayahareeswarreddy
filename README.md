@@ -1,50 +1,30 @@
-<h1 align="center">🎮 PLAYER 1: Jaya Hareeswar Reddy Gudisa</h1>
+<h1 align="center">Jaya Hareeswar Reddy Gudisa</h1>
 
 <p align="center">
-  <b>Class:</b> Software Engineer &nbsp;·&nbsp; <b>Guild:</b> Applied AI &amp; Machine Learning &nbsp;·&nbsp; <b>Base:</b> Python Backend
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=19&amp;duration=2400&amp;pause=1800&amp;color=168B91&amp;center=true&amp;vCenter=true&amp;width=440&amp;height=38&amp;lines=Software+Engineer+%2F+Python+Backend;Applied+AI+%2F+Machine+Learning" alt="Software Engineer · Python Backend · Applied AI · Machine Learning">
 </p>
 
 <p align="center">
-  <a href="https://jayahareeswarreddy.github.io/"><img src="https://img.shields.io/badge/%E2%96%B6_PORTFOLIO-22c55e?style=for-the-badge" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/jayahareeswarreddy/"><img src="https://img.shields.io/badge/LINKEDIN-0a66c2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:jayahareeswar2004@gmail.com"><img src="https://img.shields.io/badge/EMAIL-ef4444?style=for-the-badge" alt="Email"></a>
+  <a href="https://jayahareeswarreddy.github.io/"><b>Portfolio</b></a> &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/jayahareeswarreddy/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
+  <a href="mailto:jayahareeswar2004@gmail.com"><b>Email</b></a>
 </p>
 
-```text
-> Player 1 has joined the game.
-> Main quest: Python backends, RAG pipelines and AI agent workflows that hold up in production.
-> Current obsession: measuring LLM systems: retrieval quality, token cost and latency.
-```
+I build Python and FastAPI services at **TaskWin** that help AI applications search internal documents and call external tools.
 
-## 🎒 Inventory
+My favorite engineering question is **how do we know it works?** I build benchmarks to see what a search engine misses, when an agent gets stuck, and whether generated SQL returns the right answer.
 
-**⚔️ Weapons**<br>
-<img src="https://img.shields.io/badge/Python-3776ab?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/SQL-475569?style=for-the-badge" alt="SQL">
-<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI">
-<img src="https://img.shields.io/badge/PyTorch-ee4c2c?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch">
+### Selected projects
 
-**✨ Magic**<br>
-<img src="https://img.shields.io/badge/LLMs-7c3aed?style=for-the-badge" alt="LLMs">
-<img src="https://img.shields.io/badge/RAG-7c3aed?style=for-the-badge" alt="RAG">
-<img src="https://img.shields.io/badge/AI_Agents-7c3aed?style=for-the-badge" alt="AI Agents">
-<img src="https://img.shields.io/badge/Function_Calling-7c3aed?style=for-the-badge" alt="Function Calling">
-<img src="https://img.shields.io/badge/QLoRA_%26_PEFT-ff9d00?style=for-the-badge&logo=huggingface&logoColor=white" alt="QLoRA &amp; PEFT">
-<img src="https://img.shields.io/badge/Hugging_Face-ff9d00?style=for-the-badge&logo=huggingface&logoColor=white" alt="Hugging Face">
+| Project | What I built and measured |
+| :--- | :--- |
+| [**RAG Eval**](https://github.com/jayahareeswarreddy/rag-eval) | Compared 27 retrieval configurations. Splitting code by syntax instead of fixed windows raised BM25 top-1 accuracy from **86% to 96%** on 150 development questions. |
+| [**TokenGuard**](https://github.com/jayahareeswarreddy/tokenguard) | Built an LLM gateway that detects repeated tool calls. In a simulated loop, it stopped the agent after **3 calls instead of 30**. |
+| [**ChangeStream**](https://github.com/jayahareeswarreddy/ChangeStream) | Streamed PostgreSQL changes through Debezium and Kafka. The consumer can replay events without duplicating updates. |
+| [**NL2SQL**](https://github.com/jayahareeswarreddy/nl2sql) | Fine-tuned Qwen2.5-Coder with QLoRA on one T4 GPU. SQL execution accuracy rose from **66.7% to 71.5%** on 165 executable examples. |
 
-**🔍 Scouting**<br>
-<img src="https://img.shields.io/badge/Vector_Search-0f766e?style=for-the-badge" alt="Vector Search">
-<img src="https://img.shields.io/badge/BM25-0f766e?style=for-the-badge" alt="BM25">
-<img src="https://img.shields.io/badge/Hybrid_Search-0f766e?style=for-the-badge" alt="Hybrid Search">
+### Try something
 
-**🛡️ Armor**<br>
-<img src="https://img.shields.io/badge/Docker-2496ed?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
-<img src="https://img.shields.io/badge/GitHub_Actions-2088ff?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions">
-
-**🐎 Mounts**<br>
-<img src="https://img.shields.io/badge/PostgreSQL-4169e1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL">
-<img src="https://img.shields.io/badge/Kafka-231f20?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka">
-<img src="https://img.shields.io/badge/Debezium-475569?style=for-the-badge" alt="Debezium">
-<img src="https://img.shields.io/badge/CDC-475569?style=for-the-badge" alt="CDC">
-
-<p align="center"><i>Thanks for visiting. Save point reached. 💾</i></p>
+[**Explore a repository**](https://repo-explainer-agent.onrender.com/) and get answers with file and line citations.  
+[**Play Gradient Isles**](https://jayahareeswarreddy.github.io/gradient-isles/) and step through gradient descent on a 3D landscape.  
+[**Open Collab Notes**](https://collab-notes-w0qg.onrender.com/) in two tabs to see edits merge in real time.
