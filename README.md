@@ -6,6 +6,18 @@ I build Python and FastAPI services at **TaskWin** that help AI applications sea
 
 <img width="100%" src="art/stats.svg" alt="GitHub contributions, active days, peak daily contributions and public repositories">
 
+### Technical skills
+
+<img src="art/skill-code.svg" width="22" align="absmiddle" alt=""> &nbsp; **Languages** · Python, SQL, JavaScript, TypeScript, Java, C++
+
+<img src="art/skill-server.svg" width="22" align="absmiddle" alt=""> &nbsp; **Backend** · FastAPI, REST APIs, PostgreSQL, SQLite, Redis
+
+<img src="art/skill-spark.svg" width="22" align="absmiddle" alt=""> &nbsp; **Applied AI** · RAG, tool calling, embeddings, BM25, hybrid search
+
+<img src="art/skill-model.svg" width="22" align="absmiddle" alt=""> &nbsp; **Machine learning** · PyTorch, TensorFlow, scikit-learn, Hugging Face Transformers, QLoRA
+
+<img src="art/skill-stream.svg" width="22" align="absmiddle" alt=""> &nbsp; **Data and tools** · Kafka, Debezium, NumPy, pandas, Docker, GitHub Actions
+
 ### Featured projects
 
 <p align="center">
