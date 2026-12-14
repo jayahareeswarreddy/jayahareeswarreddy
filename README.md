@@ -1,20 +1,22 @@
-<h1 align="center">Jaya Hareeswar Reddy Gudisa</h1>
+<img width="100%" src="art/room.svg" alt="Jaya Hareeswar Reddy Gudisa — pixel workspace with a training curve and sleeping cat">
+
+<p align="center"><b>Software Engineer &nbsp; / &nbsp; Python Backend &nbsp; / &nbsp; Applied AI</b><br><br><a href="https://jayahareeswarreddy.github.io/">Portfolio</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/jayahareeswarreddy/">LinkedIn</a> &nbsp; · &nbsp; <a href="mailto:jayahareeswar2004@gmail.com">Email</a></p>
+
+I build Python and FastAPI services at **TaskWin** that help AI applications search internal documents and call external tools. My projects explore retrieval quality, model accuracy and the cost of running AI agents.
+
+<img width="100%" src="art/stats.svg" alt="GitHub contributions, active days, peak daily contributions and public repositories">
+
+### Featured projects
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=19&amp;duration=2400&amp;pause=1800&amp;color=168B91&amp;center=true&amp;vCenter=true&amp;width=440&amp;height=38&amp;lines=Software+Engineer+%2F+Python+Backend;Applied+AI+%2F+Machine+Learning" alt="Software Engineer · Python Backend · Applied AI · Machine Learning">
+<a href="https://github.com/jayahareeswarreddy/rag-eval"><img src="art/rag-eval.svg" width="49%" alt="RAG Eval — 27 search configurations"></a> 
+<a href="https://github.com/jayahareeswarreddy/tokenguard"><img src="art/tokenguard.svg" width="49%" alt="TokenGuard — Spending limits for AI agents"></a><br>
+<a href="https://github.com/jayahareeswarreddy/ChangeStream"><img src="art/ChangeStream.svg" width="49%" alt="ChangeStream — Replay database events safely"></a> 
+<a href="https://github.com/jayahareeswarreddy/nl2sql"><img src="art/nl2sql.svg" width="49%" alt="NL2SQL — Translate questions into SQL"></a> 
 </p>
 
-<p align="center">
-  <a href="https://jayahareeswarreddy.github.io/"><b>Portfolio</b></a> &nbsp; · &nbsp;
-  <a href="https://www.linkedin.com/in/jayahareeswarreddy/"><b>LinkedIn</b></a> &nbsp; · &nbsp;
-  <a href="mailto:jayahareeswar2004@gmail.com"><b>Email</b></a>
-</p>
-
-I build Python and FastAPI services at **TaskWin** that help AI applications search internal documents and call external tools.
-
-My favorite engineering question is **how do we know it works?** I build benchmarks to see what a search engine misses, when an agent gets stuck, and whether generated SQL returns the right answer.
-
-### Selected projects
+<details>
+<summary>View benchmarks and engineering notes</summary>
 
 | Project | What I built and measured |
 | :--- | :--- |
@@ -22,6 +24,8 @@ My favorite engineering question is **how do we know it works?** I build benchma
 | [**TokenGuard**](https://github.com/jayahareeswarreddy/tokenguard) | Built an LLM gateway that detects repeated tool calls. In a simulated loop, it stopped the agent after **3 calls instead of 30**. |
 | [**ChangeStream**](https://github.com/jayahareeswarreddy/ChangeStream) | Streamed PostgreSQL changes through Debezium and Kafka. The consumer can replay events without duplicating updates. |
 | [**NL2SQL**](https://github.com/jayahareeswarreddy/nl2sql) | Fine-tuned Qwen2.5-Coder with QLoRA on one T4 GPU. SQL execution accuracy rose from **66.7% to 71.5%** on 165 executable examples. |
+
+</details>
 
 ### Try something
 

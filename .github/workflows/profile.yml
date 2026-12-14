@@ -1,0 +1,22 @@
+name: Refresh public profile
+on:
+  schedule:
+    - cron: '17 2 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  stats:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read GitHub activity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api graphql -f query='query {user(login:"jayahareeswarreddy"){contributionsCollection{contributionCalendar{weeks{contributionDays{date contributionCount}}}} repositories(first:1,privacy:PUBLIC,isFork:false,ownerAffiliations:OWNER){totalCount}}}' > "$RUNNER_TEMP/profile.json"
+          node stats.cjs "$RUNNER_TEMP/profile.json"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add art/stats.svg
+          git diff --cached --quiet || (git commit -m "Refresh profile stats" && git push)
