@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="150" viewBox="0 0 960 150" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" role="img" aria-label="Measured results: RAG Eval 86 to 96 percent, TokenGuard 30 to 3 calls, NL2SQL 66.7 to 71.5 percent">
+<rect x="0.5" y="0.5" width="307" height="149" rx="15" fill="#06080D" stroke="#223249"/>
+<text x="24" y="62" fill="#528CFF" font-size="36" font-weight="700">86 → 96%</text>
+<text x="24" y="96" fill="#F5F6FA" font-size="16">BM25 top-1 accuracy</text>
+<text x="24" y="122" fill="#ADB6C7" font-size="13">RAG Eval · 150 dev questions</text>
+<rect x="326.5" y="0.5" width="307" height="149" rx="15" fill="#06080D" stroke="#223249"/>
+<text x="350" y="62" fill="#528CFF" font-size="36" font-weight="700">30 → 3</text>
+<text x="350" y="96" fill="#F5F6FA" font-size="16">calls before the loop is stopped</text>
+<text x="350" y="122" fill="#ADB6C7" font-size="13">TokenGuard · simulated agent loop</text>
+<rect x="652.5" y="0.5" width="307" height="149" rx="15" fill="#06080D" stroke="#223249"/>
+<text x="676" y="62" fill="#528CFF" font-size="36" font-weight="700">66.7 → 71.5%</text>
+<text x="676" y="96" fill="#F5F6FA" font-size="16">SQL execution accuracy</text>
+<text x="676" y="122" fill="#ADB6C7" font-size="13">NL2SQL · QLoRA on one T4 · 165 examples</text>
+</svg>

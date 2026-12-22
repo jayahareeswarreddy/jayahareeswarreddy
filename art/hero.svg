@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="210" viewBox="0 0 960 210" font-family="'Segoe UI',-apple-system,Helvetica,Arial,sans-serif" role="img" aria-label="Jaya Hareeswar Reddy Gudisa, Python backend engineer building AI systems">
+<defs><radialGradient id="g" cx="0.88" cy="0.05" r="0.7"><stop offset="0" stop-color="#528CFF" stop-opacity="0.22"/><stop offset="1" stop-color="#528CFF" stop-opacity="0"/></radialGradient></defs>
+<rect width="960" height="210" rx="15" fill="#06080D"/>
+<rect width="960" height="210" rx="15" fill="url(#g)"/>
+<rect x="0.5" y="0.5" width="959" height="209" rx="14.5" fill="none" stroke="#223249"/>
+<g transform="translate(56 54) scale(0.9)"><path d="M0 30L14 4h8L8 30zm12 0L26 4h8L20 30zm12 0 8-15 7 15z" fill="#528CFF"/></g>
+<text x="56" y="128" fill="#F5F6FA" font-size="44" font-weight="700" letter-spacing="-0.5">Jaya Hareeswar Reddy Gudisa</text>
+<text x="56" y="164" fill="#ADB6C7" font-size="20">Python backend engineer building retrieval and agent systems.</text>
+<text x="56" y="190" fill="#528CFF" font-size="14" letter-spacing="2">PYTHON  ·  FASTAPI  ·  APPLIED AI</text>
+</svg>
