@@ -27,4 +27,4 @@ I build Python and FastAPI services at **TaskWin** that help AI applications sea
 
 [Repo Explainer](https://repo-explainer-agent.onrender.com/) answers questions about a repository with file and line citations. &nbsp;·&nbsp; [Gradient Isles](https://jayahareeswarreddy.github.io/gradient-isles/) steps through gradient descent on a 3D landscape. &nbsp;·&nbsp; [Collab Notes](https://collab-notes-w0qg.onrender.com/) merges edits from two tabs in real time.
 
-<img width="100%" src="art/stats.svg" alt="Contribution heatmap for the past year">
+<img width="100%" src="art/stats.svg?v=2" alt="Contribution heatmap for the past year">
