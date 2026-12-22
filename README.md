@@ -22,5 +22,3 @@ I build Python and FastAPI services at **TaskWin** that help AI applications sea
 **Applied AI** RAG, tool calling, embeddings, BM25, hybrid search  
 **ML** PyTorch, TensorFlow, scikit-learn, Hugging Face Transformers, QLoRA  
 **Data and tooling** Kafka, Debezium, NumPy, pandas, Docker, GitHub Actions
-
-<img width="100%" src="art/stats.svg?v=2" alt="Contribution heatmap for the past year">
